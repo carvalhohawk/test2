@@ -1,5 +1,4 @@
 #EXTM3U
-#EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_13"
 #EXTINF:-1 tvg-id="" tvg-name="CAM 01: A Fazenda" tvg-logo="https://7svoficial.com/canais/afazenda.png" group-title="Canais | Reality Show",CAM 01: A Fazenda
 http://airloo.click:8880/20264972071740/185660543698/955684
 #EXTINF:-1 tvg-id="" tvg-name="CAM 02: A Fazenda" tvg-logo="https://7svoficial.com/canais/afazenda.png" group-title="Canais | Reality Show",CAM 02: A Fazenda
