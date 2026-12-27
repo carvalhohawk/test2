@@ -11,15 +11,15 @@ https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 #EXTINF:-1 tvg-id="GETV FAST" tvg-name="GETV FAST" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/03/GE_TV.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" group-title="ESPORTES",GETV FAST
 https://wcs-tv.walacesssantos.chatgpt.site/stream/1069354042.m3u8
 
-#EXTINF:-1 tvg-id="XSPORTS" tvg-name="XSPORTS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" group-title="ESPORTES",XSPORTS
+#EXTINF:-1 tvg-id="XSPORTS" tvg-name="XSPORTS" tvg-logo="https://raw.githubusercontent.com/szneto/BrazilTVLogos/refs/heads/main/img/Xsports.png" group-title="ESPORTES",XSPORTS
 http://186.219.52.187/zoomoo/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="RECORDNEWS" tvg-name="RECORDNEWS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/90/Record_News_2023.svg/revision/latest?cb=20231112221226" group-title="NEWS",RECORDNEWS
+#EXTINF:-1 tvg-id="RECORDNEWS" tvg-name="RECORDNEWS" tvg-logo="https://raw.githubusercontent.com/szneto/BrazilTVLogos/refs/heads/main/img/Record%20News.png" group-title="NEWS",RECORDNEWS
 https://wcs-tv.walacesssantos.chatgpt.site/stream/593176982.m3u8
 
 
 
-#EXTINF:-1 tvg-id="GLOBOPLAY NOVELAS" tvg-name="GLOBOPLAY NOVELAS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9d/Globoplay_Novelas_2025_%28Solid%29.svg/revision/latest?cb=20250714193307" group-title="TV FECHADA",GLOBOPLAY NOVELAS
+#EXTINF:-1 tvg-id="GLOBOPLAY NOVELAS" tvg-name="GLOBOPLAY NOVELAS" tvg-logo="https://raw.githubusercontent.com/szneto/BrazilTVLogos/refs/heads/main/img/Globoplay%20Novelas.png" group-title="TV FECHADA",GLOBOPLAY NOVELAS
 http://79.127.238.228:14455/VIVA.ts
