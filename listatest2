@@ -64,3 +64,10 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f9013dd0c45
 
 #EXTINF:-1 tvg-id="PBR RIDEPASS" tvg-name="PBR RIDEPASS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d0/Pbr.png/revision/latest?cb=20240703145141" group-title="ESPORTES",PBR RIDEPASS
 https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w400/p7gsnKeSQsyNYO7QrW5xedd3QTe.jpg" group-title="Séries | GloboPlay⚡PLUS",+ Arcanjo Renegado
+http://celoricdn.online:80/series/Lucas1234/Lucas1234/5509251.mp4
