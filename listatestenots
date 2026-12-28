@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="A Casa da Armadilha" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k1sUHYBO8heFYs0ni1bE8K3ioFq.jpg" group-title="FILMES",A Casa da Armadilha
-http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/124.mp4
-
-
 #EXTINF:-1 tvg-name="Arcanjo Renegado S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p7gsnKeSQsyNYO7QrW5xedd3QTe.jpg" group-title="SÉRIES | GLOBOPLAY",Arcanjo Renegado S01E01
 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/95717.mp4
 #EXTINF:-1 tvg-name="Arcanjo Renegado S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p7gsnKeSQsyNYO7QrW5xedd3QTe.jpg" group-title="SÉRIES | GLOBOPLAY",Arcanjo Renegado S01E02
@@ -533,3 +529,570 @@ http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/313260.mp4
 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/313693.mp4
 #EXTINF:-1 tvg-name="Silo S03E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n1mtrn5NpyzToGvaPJMtNipejQz.jpg" group-title="SÉRIES | APPLE TV PLUS",Silo S03E10
 http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/314219.mp4
+
+#EXTINF:-1 tvg-name="Paradise S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71925.mp4
+#EXTINF:-1 tvg-name="Paradise S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71926.mp4
+#EXTINF:-1 tvg-name="Paradise S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71927.mp4
+#EXTINF:-1 tvg-name="Paradise S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71928.mp4
+#EXTINF:-1 tvg-name="Paradise S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71929.mp4
+#EXTINF:-1 tvg-name="Paradise S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71931.mp4
+#EXTINF:-1 tvg-name="Paradise S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71932.mp4
+#EXTINF:-1 tvg-name="Paradise S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71933.mp4
+#EXTINF:-1 tvg-name="Paradise S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S02E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71934.mp4
+#EXTINF:-1 tvg-name="Paradise S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S02E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71936.mp4
+#EXTINF:-1 tvg-name="Paradise S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S02E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71937.mp4
+#EXTINF:-1 tvg-name="Paradise S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S02E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71938.mp4
+#EXTINF:-1 tvg-name="Paradise S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S02E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71939.mp4
+#EXTINF:-1 tvg-name="Paradise S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S02E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/71941.mp4
+#EXTINF:-1 tvg-name="Paradise S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S02E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249839.mp4
+#EXTINF:-1 tvg-name="Paradise S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWoZDnP8eu4bpEnKF0WQ6VNF2j4.jpg" group-title="SÉRIES | DISNEY PLUS",Paradise S02E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250430.mp4
+
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33246.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33247.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33249.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33250.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33251.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33252.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33254.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33255.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S01E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33256.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250892.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/251726.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252060.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252061.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/253472.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254314.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/255015.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/255761.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/272338.mp4
+#EXTINF:-1 tvg-name="Seus Amigos e Vizinhos S02E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL5w0u3dqRLK9Ghlmmx6k8a6Uv2.jpg" group-title="SÉRIES | APPLE TV PLUS",Seus Amigos e Vizinhos S02E10
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/300741.mp4
+
+#EXTINF:-1 tvg-name="Industry S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122154.mp4
+#EXTINF:-1 tvg-name="Industry S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122155.mp4
+#EXTINF:-1 tvg-name="Industry S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122156.mp4
+#EXTINF:-1 tvg-name="Industry S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122157.mp4
+#EXTINF:-1 tvg-name="Industry S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122158.mp4
+#EXTINF:-1 tvg-name="Industry S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122159.mp4
+#EXTINF:-1 tvg-name="Industry S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122160.mp4
+#EXTINF:-1 tvg-name="Industry S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122161.mp4
+#EXTINF:-1 tvg-name="Industry S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S02E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122162.mp4
+#EXTINF:-1 tvg-name="Industry S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S02E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122163.mp4
+#EXTINF:-1 tvg-name="Industry S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S02E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122164.mp4
+#EXTINF:-1 tvg-name="Industry S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S02E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122165.mp4
+#EXTINF:-1 tvg-name="Industry S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S02E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122166.mp4
+#EXTINF:-1 tvg-name="Industry S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S02E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122167.mp4
+#EXTINF:-1 tvg-name="Industry S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S02E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122168.mp4
+#EXTINF:-1 tvg-name="Industry S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S02E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122169.mp4
+#EXTINF:-1 tvg-name="Industry S03E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S03E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122170.mp4
+#EXTINF:-1 tvg-name="Industry S03E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S03E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122171.mp4
+#EXTINF:-1 tvg-name="Industry S03E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S03E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122172.mp4
+#EXTINF:-1 tvg-name="Industry S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S03E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122173.mp4
+#EXTINF:-1 tvg-name="Industry S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S03E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122174.mp4
+#EXTINF:-1 tvg-name="Industry S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S03E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122175.mp4
+#EXTINF:-1 tvg-name="Industry S03E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S03E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122176.mp4
+#EXTINF:-1 tvg-name="Industry S03E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S03E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122177.mp4
+#EXTINF:-1 tvg-name="Industry S04E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S04E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122178.mp4
+#EXTINF:-1 tvg-name="Industry S04E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S04E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122179.mp4
+#EXTINF:-1 tvg-name="Industry S04E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S04E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122180.mp4
+#EXTINF:-1 tvg-name="Industry S04E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S04E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122181.mp4
+#EXTINF:-1 tvg-name="Industry S04E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S04E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122182.mp4
+#EXTINF:-1 tvg-name="Industry S04E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S04E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122183.mp4
+#EXTINF:-1 tvg-name="Industry S04E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S04E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122184.mp4
+#EXTINF:-1 tvg-name="Industry S04E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZ7YFEOxAKfjXJKWm0sYFXQ8n8A.jpg" group-title="SÉRIES | MAX",Industry S04E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/122185.mp4
+
+#EXTINF:-1 tvg-name="Slow Horses S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33386.mp4
+#EXTINF:-1 tvg-name="Slow Horses S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33387.mp4
+#EXTINF:-1 tvg-name="Slow Horses S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33388.mp4
+#EXTINF:-1 tvg-name="Slow Horses S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33390.mp4
+#EXTINF:-1 tvg-name="Slow Horses S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33391.mp4
+#EXTINF:-1 tvg-name="Slow Horses S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33392.mp4
+#EXTINF:-1 tvg-name="Slow Horses S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S02E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33394.mp4
+#EXTINF:-1 tvg-name="Slow Horses S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S02E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33395.mp4
+#EXTINF:-1 tvg-name="Slow Horses S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S02E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33396.mp4
+#EXTINF:-1 tvg-name="Slow Horses S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S02E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33397.mp4
+#EXTINF:-1 tvg-name="Slow Horses S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S02E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33399.mp4
+#EXTINF:-1 tvg-name="Slow Horses S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S02E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33400.mp4
+#EXTINF:-1 tvg-name="Slow Horses S03E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S03E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33401.mp4
+#EXTINF:-1 tvg-name="Slow Horses S03E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S03E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33402.mp4
+#EXTINF:-1 tvg-name="Slow Horses S03E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S03E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33404.mp4
+#EXTINF:-1 tvg-name="Slow Horses S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S03E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33405.mp4
+#EXTINF:-1 tvg-name="Slow Horses S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S03E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33406.mp4
+#EXTINF:-1 tvg-name="Slow Horses S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S03E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33407.mp4
+#EXTINF:-1 tvg-name="Slow Horses S04E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S04E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33409.mp4
+#EXTINF:-1 tvg-name="Slow Horses S04E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S04E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33410.mp4
+#EXTINF:-1 tvg-name="Slow Horses S04E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S04E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33411.mp4
+#EXTINF:-1 tvg-name="Slow Horses S04E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S04E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33413.mp4
+#EXTINF:-1 tvg-name="Slow Horses S04E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S04E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33414.mp4
+#EXTINF:-1 tvg-name="Slow Horses S04E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S04E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33415.mp4
+#EXTINF:-1 tvg-name="Slow Horses S05E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S05E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33416.mp4
+#EXTINF:-1 tvg-name="Slow Horses S05E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S05E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33418.mp4
+#EXTINF:-1 tvg-name="Slow Horses S05E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S05E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33419.mp4
+#EXTINF:-1 tvg-name="Slow Horses S05E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S05E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33420.mp4
+#EXTINF:-1 tvg-name="Slow Horses S05E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S05E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33421.mp4
+#EXTINF:-1 tvg-name="Slow Horses S05E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdNvIaPXpkUZl5tQLsTP15osfu2.jpg" group-title="SÉRIES | APPLE TV PLUS",Slow Horses S05E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/33423.mp4
+
+#EXTINF:-1 tvg-name="Terra da Mafia S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232611.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232612.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232613.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232614.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232615.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232616.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232617.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232618.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232619.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S01E10
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/232620.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E01
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565614.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E02
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565615.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E03
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565616.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E04
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565617.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E05
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565618.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E06
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565619.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E07
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565620.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E08
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565621.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E09
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565622.mp4
+#EXTINF:-1 tvg-name="Terra da Mafia S02E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/89DEvnUmRAZraf84jLjtkN4SH8B.jpg" group-title="SÉRIES | PARAMOUNT",Terra da Mafia S02E10
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3565623.mp4
+
+#EXTINF:-1 tvg-name="O Cavaleiro dos Sete Reinos S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mweOUz4YNESmCPNP24mnaHkxF70.jpg" group-title="SÉRIES | MAX",O Cavaleiro dos Sete Reinos S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247174.mp4
+#EXTINF:-1 tvg-name="O Cavaleiro dos Sete Reinos S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mweOUz4YNESmCPNP24mnaHkxF70.jpg" group-title="SÉRIES | MAX",O Cavaleiro dos Sete Reinos S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247175.mp4
+#EXTINF:-1 tvg-name="O Cavaleiro dos Sete Reinos S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mweOUz4YNESmCPNP24mnaHkxF70.jpg" group-title="SÉRIES | MAX",O Cavaleiro dos Sete Reinos S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247176.mp4
+#EXTINF:-1 tvg-name="O Cavaleiro dos Sete Reinos S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mweOUz4YNESmCPNP24mnaHkxF70.jpg" group-title="SÉRIES | MAX",O Cavaleiro dos Sete Reinos S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247177.mp4
+#EXTINF:-1 tvg-name="O Cavaleiro dos Sete Reinos S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mweOUz4YNESmCPNP24mnaHkxF70.jpg" group-title="SÉRIES | MAX",O Cavaleiro dos Sete Reinos S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247178.mp4
+#EXTINF:-1 tvg-name="O Cavaleiro dos Sete Reinos S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mweOUz4YNESmCPNP24mnaHkxF70.jpg" group-title="SÉRIES | MAX",O Cavaleiro dos Sete Reinos S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/247179.mp4
+
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115120.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115121.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115122.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115123.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115124.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115125.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115126.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115127.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115128.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S01E10
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115129.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S02E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115130.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S02E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115131.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S02E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115132.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S02E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115133.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S02E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115134.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S02E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115135.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S02E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115136.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S02E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/115137.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S03E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S03E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/307013.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S03E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S03E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/307657.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S03E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S03E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/308280.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S03E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/308844.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S03E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309256.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S03E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309884.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S03E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S03E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/311103.mp4
+#EXTINF:-1 tvg-name="A Casa do Dragao S03E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNmGU54YkaCVrVcyKeA0YUs27UU.jpg" group-title="SÉRIES | MAX",A Casa do Dragao S03E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/312055.mp4
+
+#EXTINF:-1 tvg-name="Rooster S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/248967.mp4
+#EXTINF:-1 tvg-name="Rooster S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252448.mp4
+#EXTINF:-1 tvg-name="Rooster S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249933.mp4
+#EXTINF:-1 tvg-name="Rooster S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250887.mp4
+#EXTINF:-1 tvg-name="Rooster S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/251612.mp4
+#EXTINF:-1 tvg-name="Rooster S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252449.mp4
+#EXTINF:-1 tvg-name="Rooster S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252450.mp4
+#EXTINF:-1 tvg-name="Rooster S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252451.mp4
+#EXTINF:-1 tvg-name="Rooster S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/253995.mp4
+#EXTINF:-1 tvg-name="Rooster S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzH7ZI7U0DipQeHyzIUeqJSuZ0b.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Rooster S01E10
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/254373.mp4
+
+#EXTINF:-1 tvg-name="Lucky S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qdobPy3No4Fi3dCzcIDP9n8AjcO.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Lucky S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309315.mp4
+#EXTINF:-1 tvg-name="Lucky S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qdobPy3No4Fi3dCzcIDP9n8AjcO.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Lucky S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309316.mp4
+#EXTINF:-1 tvg-name="Lucky S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qdobPy3No4Fi3dCzcIDP9n8AjcO.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Lucky S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/309674.mp4
+#EXTINF:-1 tvg-name="Lucky S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qdobPy3No4Fi3dCzcIDP9n8AjcO.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Lucky S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/310413.mp4
+#EXTINF:-1 tvg-name="Lucky S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qdobPy3No4Fi3dCzcIDP9n8AjcO.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Lucky S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/311266.mp4
+#EXTINF:-1 tvg-name="Lucky S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qdobPy3No4Fi3dCzcIDP9n8AjcO.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Lucky S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/312184.mp4
+#EXTINF:-1 tvg-name="Lucky S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qdobPy3No4Fi3dCzcIDP9n8AjcO.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Lucky S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/312779.mp4
+
+#EXTINF:-1 tvg-name="Delegado S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cIOmMW9cNqVvA6d2LY3c7FZjVCe.jpg" group-title="SÉRIES | GLOBOPLAY",Delegado S01E01
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3615620.mp4
+#EXTINF:-1 tvg-name="Delegado S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cIOmMW9cNqVvA6d2LY3c7FZjVCe.jpg" group-title="SÉRIES | GLOBOPLAY",Delegado S01E02
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3615621.mp4
+#EXTINF:-1 tvg-name="Delegado S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cIOmMW9cNqVvA6d2LY3c7FZjVCe.jpg" group-title="SÉRIES | GLOBOPLAY",Delegado S01E03
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3615622.mp4
+#EXTINF:-1 tvg-name="Delegado S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cIOmMW9cNqVvA6d2LY3c7FZjVCe.jpg" group-title="SÉRIES | GLOBOPLAY",Delegado S01E04
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3615623.mp4
+#EXTINF:-1 tvg-name="Delegado S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cIOmMW9cNqVvA6d2LY3c7FZjVCe.jpg" group-title="SÉRIES | GLOBOPLAY",Delegado S01E05
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3615624.mp4
+#EXTINF:-1 tvg-name="Delegado S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cIOmMW9cNqVvA6d2LY3c7FZjVCe.jpg" group-title="SÉRIES | GLOBOPLAY",Delegado S01E06
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3615625.mp4
+#EXTINF:-1 tvg-name="Delegado S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cIOmMW9cNqVvA6d2LY3c7FZjVCe.jpg" group-title="SÉRIES | GLOBOPLAY",Delegado S01E07
+http://feliznatalxp.live:80/series/3llohwk4g9/kwf099q30o/3619946.mp4
+
+#EXTINF:-1 tvg-name="The Pitt S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129167.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129168.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129169.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129170.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129171.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129172.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129173.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129174.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129175.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E10
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129176.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E11
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129177.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E12
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129178.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E13
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129179.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E14
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129180.mp4
+#EXTINF:-1 tvg-name="The Pitt S01E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S01E15
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129181.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129182.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129183.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129184.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129185.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129186.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129187.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129188.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129189.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/129190.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E10
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249903.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E11
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249761.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E12
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250126.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E13" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E13
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250962.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E14" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E14
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/251752.mp4
+#EXTINF:-1 tvg-name="The Pitt S02E15" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg" group-title="SÉRIES | MAX",The Pitt S02E15
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/252194.mp4
+
+#EXTINF:-1 tvg-name="Pluribus S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9J7CXVI5gjkyUo6trV7m85gssW.jpg" group-title="SÉRIES | APPLE TV PLUS",Pluribus S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/32194.mp4
+#EXTINF:-1 tvg-name="Pluribus S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9J7CXVI5gjkyUo6trV7m85gssW.jpg" group-title="SÉRIES | APPLE TV PLUS",Pluribus S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/32196.mp4
+#EXTINF:-1 tvg-name="Pluribus S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9J7CXVI5gjkyUo6trV7m85gssW.jpg" group-title="SÉRIES | APPLE TV PLUS",Pluribus S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/32197.mp4
+#EXTINF:-1 tvg-name="Pluribus S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9J7CXVI5gjkyUo6trV7m85gssW.jpg" group-title="SÉRIES | APPLE TV PLUS",Pluribus S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/32198.mp4
+#EXTINF:-1 tvg-name="Pluribus S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9J7CXVI5gjkyUo6trV7m85gssW.jpg" group-title="SÉRIES | APPLE TV PLUS",Pluribus S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/32199.mp4
+#EXTINF:-1 tvg-name="Pluribus S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9J7CXVI5gjkyUo6trV7m85gssW.jpg" group-title="SÉRIES | APPLE TV PLUS",Pluribus S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/32201.mp4
+#EXTINF:-1 tvg-name="Pluribus S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9J7CXVI5gjkyUo6trV7m85gssW.jpg" group-title="SÉRIES | APPLE TV PLUS",Pluribus S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/32202.mp4
+#EXTINF:-1 tvg-name="Pluribus S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9J7CXVI5gjkyUo6trV7m85gssW.jpg" group-title="SÉRIES | APPLE TV PLUS",Pluribus S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/32203.mp4
+#EXTINF:-1 tvg-name="Pluribus S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p9J7CXVI5gjkyUo6trV7m85gssW.jpg" group-title="SÉRIES | APPLE TV PLUS",Pluribus S01E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/32204.mp4
+
+#EXTINF:-1 tvg-name="Falando a Real S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29887.mp4
+#EXTINF:-1 tvg-name="Falando a Real S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29889.mp4
+#EXTINF:-1 tvg-name="Falando a Real S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29890.mp4
+#EXTINF:-1 tvg-name="Falando a Real S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29891.mp4
+#EXTINF:-1 tvg-name="Falando a Real S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29893.mp4
+#EXTINF:-1 tvg-name="Falando a Real S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29894.mp4
+#EXTINF:-1 tvg-name="Falando a Real S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29895.mp4
+#EXTINF:-1 tvg-name="Falando a Real S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S01E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29896.mp4
+#EXTINF:-1 tvg-name="Falando a Real S01E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S01E10
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29898.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29899.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29900.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29902.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29903.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29904.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29905.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29907.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29908.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29909.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E10
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29910.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E11
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29912.mp4
+#EXTINF:-1 tvg-name="Falando a Real S02E12" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S02E12
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29913.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29914.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29916.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29917.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29918.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29919.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29921.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/29922.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/249163.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250064.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E10
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/250626.mp4
+#EXTINF:-1 tvg-name="Falando a Real S03E11" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hFm2BotenkhcLwrOXp8JlwcKw4O.jpg" group-title="SÉRIES | APPLE TV PLUS",Falando a Real S03E11
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/251488.mp4
+
+#EXTINF:-1 tvg-name="Fallout S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9161.mp4
+#EXTINF:-1 tvg-name="Fallout S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9163.mp4
+#EXTINF:-1 tvg-name="Fallout S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9164.mp4
+#EXTINF:-1 tvg-name="Fallout S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9165.mp4
+#EXTINF:-1 tvg-name="Fallout S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9166.mp4
+#EXTINF:-1 tvg-name="Fallout S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9168.mp4
+#EXTINF:-1 tvg-name="Fallout S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9169.mp4
+#EXTINF:-1 tvg-name="Fallout S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9170.mp4
+#EXTINF:-1 tvg-name="Fallout S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S02E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9172.mp4
+#EXTINF:-1 tvg-name="Fallout S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S02E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9173.mp4
+#EXTINF:-1 tvg-name="Fallout S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S02E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9174.mp4
+#EXTINF:-1 tvg-name="Fallout S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S02E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9176.mp4
+#EXTINF:-1 tvg-name="Fallout S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S02E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9177.mp4
+#EXTINF:-1 tvg-name="Fallout S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S02E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9178.mp4
+#EXTINF:-1 tvg-name="Fallout S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S02E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9179.mp4
+#EXTINF:-1 tvg-name="Fallout S02E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP7Wxny1ZsuVOb6mFYP4seFx3cY.jpg" group-title="SÉRIES | AMAZON PRIME VIDEO",Fallout S02E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/9181.mp4
+
+#EXTINF:-1 tvg-name="The Last of Us S01E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S01E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128977.mp4
+#EXTINF:-1 tvg-name="The Last of Us S01E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S01E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128978.mp4
+#EXTINF:-1 tvg-name="The Last of Us S01E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S01E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128979.mp4
+#EXTINF:-1 tvg-name="The Last of Us S01E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S01E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128980.mp4
+#EXTINF:-1 tvg-name="The Last of Us S01E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S01E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128981.mp4
+#EXTINF:-1 tvg-name="The Last of Us S01E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S01E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128982.mp4
+#EXTINF:-1 tvg-name="The Last of Us S01E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S01E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128983.mp4
+#EXTINF:-1 tvg-name="The Last of Us S01E08" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S01E08
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128984.mp4
+#EXTINF:-1 tvg-name="The Last of Us S01E09" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S01E09
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128985.mp4
+#EXTINF:-1 tvg-name="The Last of Us S02E01" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S02E01
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128986.mp4
+#EXTINF:-1 tvg-name="The Last of Us S02E02" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S02E02
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128987.mp4
+#EXTINF:-1 tvg-name="The Last of Us S02E03" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S02E03
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128988.mp4
+#EXTINF:-1 tvg-name="The Last of Us S02E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S02E04
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128989.mp4
+#EXTINF:-1 tvg-name="The Last of Us S02E05" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S02E05
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128990.mp4
+#EXTINF:-1 tvg-name="The Last of Us S02E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S02E06
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128991.mp4
+#EXTINF:-1 tvg-name="The Last of Us S02E07" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el1KQzwdIm17I3A6cYPfsVIWhfX.jpg" group-title="SÉRIES | MAX",The Last of Us S02E07
+http://dbonline.tech-cdn.top:80/series/ke-vin-0928392083/PZjF6XATTZ/128992.mp4
