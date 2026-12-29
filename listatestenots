@@ -11,9 +11,6 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u
 #EXTINF:-1 tvg-id="RECORD" tvg-name="RECORD" tvg-logo="https://raw.githubusercontent.com/szneto/BrazilTVLogos/refs/heads/main/img/Record.png" group-title="TV ABERTA",RECORD
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="REDETV!" tvg-name="REDETV!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/11/RedeTV%21_2019_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" group-title="TV ABERTA",REDETV!
-https://wcs-tv.walacesssantos.chatgpt.site/stream/379928808.m3u8
-
 #EXTINF:-1 tvg-id="TV APARECIDA" tvg-name="TV APARECIDA" tvg-logo="https://raw.githubusercontent.com/szneto/BrazilTVLogos/refs/heads/main/img/TV%20Aparecida.png" group-title="TV ABERTA",TV APARECIDA
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/TV_Aparecida/TV_Aparecida_BR/TV_Aparecida.m3u8
 
@@ -34,9 +31,6 @@ https://wcs-tv.walacesssantos.chatgpt.site/stream/1069354042.m3u8
 
 #EXTINF:-1 tvg-id="UFC" tvg-name="UFC" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/26/UFC_2015_%28Print%29.svg/revision/latest/scale-to-width-down/1000?cb=20230429023729" group-title="ESPORTES",UFC
 https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
-
-#EXTINF:-1 tvg-id="GLORY KICKBOXING" tvg-name="GLORY KICKBOXING" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/3/3a/Glory_Logo.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" group-title="ESPORTES",GLORY KICKBOXING
-https://87e5452b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMLWJyX0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PFL" tvg-name="PFL" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/32/ProfessionalFightersLeagueShieldLogo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="ESPORTES",PFL
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
@@ -63,6 +57,30 @@ http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/311990.mp4
 
 #EXTINF:-1 tvg-name="Titanic 4K" tvg-logo="https://image.tmdb.org/t/p/w500/As0zX43h3w6kD2NS4uVHu9HKdEh.jpg" group-title="FILMES | 4K UHD",Titanic 4K
 http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58847.mp4
+
+#EXTINF:-1 tvg-name="Cidade de Deus" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gfnXixcGC060QcG6JPxN6AMdVsq.jpg" group-title="FILMES | Ação",Cidade de Deus
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/2809.mp4
+
+#EXTINF:-1 tvg-name="Gladiador" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4DUClyGA6OqjXv6yC0Imf6THGfp.jpg" group-title="FILMES | Ação",Gladiador
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/3901.mp4
+
+#EXTINF:-1 tvg-name="Duna 4K [HDR]" tvg-logo="https://image.tmdb.org/t/p/w500/7PQdUB1KDxMxdw7KBdFFgI9kJPv.jpg" group-title="FILMES | 4K UHD",Duna 4K [HDR]
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55642.mp4
+
+#EXTINF:-1 tvg-name="Coringa 4K" tvg-logo="https://image.tmdb.org/t/p/w500/xLxgVxFWvb9hhUyCDDXxRPPnFck.jpg" group-title="FILMES | 4K UHD",Coringa 4K
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/55323.mp4
+
+#EXTINF:-1 tvg-name="O Lobo de Wall Street" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sIy0jXDkaMf3SDZGaWcmkC2IOl.jpg" group-title="FILMES | Drama",O Lobo de Wall Street
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/29200.mp4
+
+#EXTINF:-1 tvg-name="Top Gun Maverick 4K [HDR]" tvg-logo="https://image.tmdb.org/t/p/w500/2EEaX9eHqgdBQlX4gOCCYSvlxAg.jpg" group-title="FILMES | 4K UHD",Top Gun Maverick 4K [HDR]
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/58862.mp4
+
+#EXTINF:-1 tvg-name="Mad Max Estrada da Fúria" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tH64gzAHDFg7EFcgfkkZyHdGM5P.jpg" group-title="FILMES | Ação",Mad Max Estrada da Fúria
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4806.mp4
+
+#EXTINF:-1 tvg-name="Ford vs. Ferrari" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t8L9dqNMclXJHP0TesPsPS2RvB1.jpg" group-title="FILMES | Drama",Ford vs. Ferrari
+http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/26232.mp4
 
 
 
