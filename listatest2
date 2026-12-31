@@ -17,7 +17,7 @@ https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/TV_Aparecida/TV_Aparecida_BR/TV_
 #EXTINF:-1 tvg-id="CANCAO NOVA" tvg-name="CANCAO NOVA" tvg-logo="https://raw.githubusercontent.com/szneto/BrazilTVLogos/refs/heads/main/img/Can%C3%A7%C3%A3o%20Nova.png" group-title="TV ABERTA",CANCAO NOVA
 http://170.83.16.50/CANCAO_NOVA/index.m3u8
 
-#EXTINF:-1 tvg-id="REDE VIDA" tvg-name="REDE VIDA" tvg-logo="https://img.faz-o-eli.online/redevida.png"" group-title="TV ABERTA",REDE VIDA
+#EXTINF:-1 tvg-id="REDE VIDA" tvg-name="REDE VIDA" tvg-logo="https://img.faz-o-eli.online/redevida.png" group-title="TV ABERTA",REDE VIDA
 https://live.lixe.net/hls/g3/Rede%20Vida%20HD%2B%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="BAND SPORTS" tvg-name="BAND SPORTS" tvg-logo="https://raw.githubusercontent.com/szneto/BrazilTVLogos/refs/heads/main/img/Band%20Sports.png" group-title="ESPORTES",BAND SPORTS
